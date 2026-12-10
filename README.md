@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2685-count-the-number-of-complete-components](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
@@ -564,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -572,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chintagadaharshini/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Geometry
